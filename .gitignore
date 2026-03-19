@@ -1,0 +1,12 @@
+# Ignore sensitive files
+google_creds.json
+.env
+
+# Garmin Connect
+.garminconnect/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
